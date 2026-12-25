@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MediMind AI — Enterprise AI-Powered Intelligent Healthcare Ecosystem
 
 MediMind AI is a full-stack, accessibility-first intelligent healthcare platform connecting **Patients**, **Doctors**, **Hospital Administrators**, and **Specialized Multi-Agent AI Assistants** (powered by MERN, FastAPI, LangChain, LangGraph, Qdrant, and Socket.IO).
@@ -68,3 +69,6 @@ All synthetic development accounts use password **`MediMind@123`**:
 
 See [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [API.md](docs/API.md) for detailed technical specifications.
 
+=======
+# MediMind
+>>>>>>> 0e87ad1ce8ac7f0832f093c5f2db7532d2b429b0
