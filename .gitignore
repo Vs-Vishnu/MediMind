@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+uploads/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mongodb-data/
+.dev-dist/
+coverage/
+

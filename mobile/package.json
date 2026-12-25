@@ -1,0 +1,15 @@
+{
+  "name": "medimind-mobile-emergency",
+  "version": "1.0.0",
+  "description": "Capacitor native Android sensor and background accident detection bridge for MediMind AI",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/accidentDetector.test.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/geolocation": "^6.0.1",
+    "@capacitor/motion": "^6.0.1"
+  }
+}
